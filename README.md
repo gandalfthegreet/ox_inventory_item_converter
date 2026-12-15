@@ -178,4 +178,6 @@ The converter is designed to be extensible. To add support for new formats:
 
 ## License
 
-This tool is provided as-is for FiveM server administration.
+The code is licensed under the GNU GPL v3 (see `LICENSE`).
+
+`input/items.txt` is a copy of the example `data/items.lua` from [ox_inventory](https://github.com/overextended/ox_inventory) by Overextended (GPL-3.0), kept as sample input.
